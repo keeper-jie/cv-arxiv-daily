@@ -69,6 +69,7 @@ Add more categories in `category_list` â€” e.g. `["cs.CV", "cs.AI", "cs.RO"]` â€
 
 | Date | Papers | Link |
 |------|--------|------|
+| 2026-12-11 | 711 | [cs.CV, cs.AI](md/2026-12-11.md) |
 | 2026-12-10 | 784 | [cs.CV, cs.AI](md/2026-12-10.md) |
 | 2026-12-09 | 813 | [cs.CV, cs.AI](md/2026-12-09.md) |
 | 2026-12-08 | 1681 | [cs.CV, cs.AI](md/2026-12-08.md) |
